@@ -12,3 +12,5 @@ To contribute to the development, check out the [GitHub Repository](/srtfisher/l
 
 ##FAQ
 1. [[Forgot my login URL]]
+2. [[How can I get back in if I am locked out]]
+3. [[Add a file to the whitelist to not protect it]]
