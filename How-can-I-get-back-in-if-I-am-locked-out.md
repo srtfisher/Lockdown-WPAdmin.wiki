@@ -1,0 +1,3 @@
+You can create a `.txt` file named `disable_auth.txt` in your `/wp-content/plugins/lockdown-wp-admin/` folder (The full file path would be /wp-content/plugins/lockdown-wp-admin/disable_auth.txt).
+
+We don't care about the content but that will disable the HTTP Auth and whatever was locking you out of your site. This will disable HTTP authentication, hiding your login/wp-admin URLs. We highly recommend that you delete this file after you are back in!
